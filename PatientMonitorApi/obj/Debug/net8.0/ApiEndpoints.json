@@ -1,0 +1,23 @@
+[
+  {
+    "ContainingType": "PatientMonitorApi.Controllers.PatientsController",
+    "Method": "GetPatientVitals",
+    "RelativePath": "api/Patients/vitals",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "locCode",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "topCount",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
